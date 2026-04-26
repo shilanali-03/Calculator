@@ -1,0 +1,11 @@
+C:\Users\adria\Documents\ShilanMiniräknare\ShilanMiniräknare\bin\Debug\ShilanMiniräknare.exe.config
+C:\Users\adria\Documents\ShilanMiniräknare\ShilanMiniräknare\bin\Debug\ShilanMiniräknare.exe
+C:\Users\adria\Documents\ShilanMiniräknare\ShilanMiniräknare\bin\Debug\ShilanMiniräknare.pdb
+C:\Users\adria\Documents\ShilanMiniräknare\ShilanMiniräknare\obj\Debug\ShilanMiniräknare.csproj.AssemblyReference.cache
+C:\Users\adria\Documents\ShilanMiniräknare\ShilanMiniräknare\obj\Debug\ShilanMiniräknare.csproj.SuggestedBindingRedirects.cache
+C:\Users\adria\Documents\ShilanMiniräknare\ShilanMiniräknare\obj\Debug\ShilanMiniräknare.Form1.resources
+C:\Users\adria\Documents\ShilanMiniräknare\ShilanMiniräknare\obj\Debug\ShilanMiniräknare.Properties.Resources.resources
+C:\Users\adria\Documents\ShilanMiniräknare\ShilanMiniräknare\obj\Debug\ShilanMiniräknare.csproj.GenerateResource.cache
+C:\Users\adria\Documents\ShilanMiniräknare\ShilanMiniräknare\obj\Debug\ShilanMiniräknare.csproj.CoreCompileInputs.cache
+C:\Users\adria\Documents\ShilanMiniräknare\ShilanMiniräknare\obj\Debug\ShilanMiniräknare.exe
+C:\Users\adria\Documents\ShilanMiniräknare\ShilanMiniräknare\obj\Debug\ShilanMiniräknare.pdb
